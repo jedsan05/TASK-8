@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="cal.css">
+    <script src="cal.js" defer></script>
+    <title>Calculator</title>
+</head>
+<body>
+    <div class="calculator">
+        <input type="text" id="display" class="display" value="" disabled>
+        <br>
+        <input type="button" value="1" onclick="addToDisplay('1')">
+        <input type="button" value="2" onclick="addToDisplay('2')">
+        <input type="button" value="3" onclick="addToDisplay('3')">
+        <br>
+        <input type="button" value="4" onclick="addToDisplay('4')">
+        <input type="button" value="5" onclick="addToDisplay('5')">
+        <input type="button" value="6" onclick="addToDisplay('6')">
+        <br>
+        <input type="button" value="7" onclick="addToDisplay('7')">
+        <input type="button" value="8" onclick="addToDisplay('8')">
+        <input type="button" value="9" onclick="addToDisplay('9')">
+        <br>    
+        
+        <div class="cal_button">
+            <input type="button" value="-" onclick="addToDisplay('-')">
+            <input type="button" value="÷" onclick="addToDisplay('÷')">
+            <input type="button" value="x" onclick="addToDisplay('x')">
+            <input type="button" value="+" onclick="addToDisplay('+')">
+        </div>
+
+        <div class="special">
+              <input type="button" value="C" onclick="clearDisplay()">
+              <input type="button" value="=" onclick="calculate()">
+ 
+              <br> 
+            </div>
+
+
+
+
+    </div>
+</body>
+</html>

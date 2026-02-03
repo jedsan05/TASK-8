@@ -1,0 +1,70 @@
+.calculator {
+    width: 300px;
+    margin: auto;
+    border: 5px solid #ccc;
+    padding: 10px;
+    box-shadow: 0 0 500px rgba(0, 0, 0, 0.1);
+    background-color: white;
+    
+}
+
+.calculator input{
+background-color: rgb(69, 74, 80);
+border: none;
+}
+
+.cal_button {
+    
+    display: flex;
+    flex-direction: row;
+    width: 90%; 
+    
+    padding: 10px;
+    background-color: white;
+  }
+  
+ .special{
+    width: 400px;
+    display: flex;
+    flex-direction: row;
+    width: 90%; 
+    padding: 10px;
+
+
+
+ }
+ .display {
+    width: 100%;
+    height: 50px;
+    background-color: #f0f0f0; /* Light gray background */
+    color: black; /* Black font color for inputted numbers */
+    border: 2px solid #ccc; /* Border for the display */
+    font-size: 20px; /* Larger font size */
+    text-align: right; /* Align text to the right */
+    padding: 5px; /* Add padding inside the display */
+    box-sizing: border-box; /* Ensure padding doesn't affect width */
+}
+
+
+.calculator input[type="text"] {
+    width: calc(90% );
+    height: 50px;
+    margin-bottom: 10px;
+    font-size: 18px;
+    text-align: center;
+}
+.calculator input[type="button"] {
+    width: 80px;
+    height: 50px;
+    margin: 5px;
+    font-size:20px;
+}
+
+.cal_button input{
+    background-color: rgb(255, 251, 0);
+    border: none;
+  }
+    .special input{
+        background-color: rgb(255, 94, 94);
+        border: none;
+    }
